@@ -13,7 +13,7 @@ seo:
   no_index: false
 hero_block:
   _name: Hero
-  heading: Astro Minimal Starter
+  heading: Astro Minimal Starter 2
   subheading: >-
     A **minimal** starting point for developers looking to build a website with
     Astro, using Editable Regions in CloudCannon. Create your own copy, and
